@@ -1,2 +1,2 @@
-# c-practice-basic-questions
+# c-basic-questions-practice
 c basic questions revision 
